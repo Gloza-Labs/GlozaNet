@@ -1,0 +1,142 @@
+{
+  "name": "glozanet",
+  "version": "2.1.2",
+  "desktopName": "GlozaNet",
+  "author": "GlozaLabs",
+  "homepage": "https://github.com/Gloza-Labs/GlozaNet",
+  "description": "The official Gloza browser.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist-mac-intel": "electron-builder --mac --x64",
+    "dist-mac-arm": "electron-builder --mac --arm64",
+    "dist-mac-all": "electron-builder --mac --x64 --arm64",
+    "dist-win": "electron-builder --win",
+    "dist-deb": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.glozalabs.glozanet",
+    "productName": "GlozaNet",
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "files": [
+      "**/*"
+    ],
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "assets/dmgIcon.icns",
+      "identity": null,
+      "minimumSystemVersion": "12.0",
+      "extendInfo": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLName": "Web site URL",
+            "CFBundleURLSchemes": [
+              "http",
+              "https"
+            ]
+          }
+        ],
+        "CFBundleDocumentTypes": [
+          {
+            "CFBundleTypeRole": "Viewer",
+            "LSItemContentTypes": [
+              "public.html"
+            ]
+          },
+          {
+            "CFBundleTypeRole": "Viewer",
+            "LSItemContentTypes": [
+              "public.xhtml"
+            ]
+          }
+        ]
+      }
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/icon-512.png"
+    },
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "executableName": "glozanet",
+      "icon": "assets/icons",
+      "category": "Network;WebBrowser",
+      "synopsis": "The official Gloza browser.",
+      "mimeTypes": [
+        "text/html",
+        "application/xhtml+xml",
+        "x-scheme-handler/http",
+        "x-scheme-handler/https"
+      ],
+      "desktop": {
+        "entry": {
+          "GenericName": "Web Browser",
+          "Keywords": "Internet;WWW;Browser;Web;Explorer;"
+        }
+      },
+      "syncDesktopName": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "allowElevation": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "GlozaNet",
+      "license": "assets/license.rtf",
+      "include": "build/installer.nsh"
+    },
+    "dmg": {
+      "title": "Install GlozaNet 2.1.2",
+      "icon": "assets/dmgIcon.icns",
+      "background": "assets/bg.png",
+      "window": {
+        "width": 540,
+        "height": 380,
+        "x": 400,
+        "y": 200
+      },
+      "iconSize": 128,
+      "contents": [
+        {
+          "x": 130,
+          "y": 200,
+          "type": "file"
+        },
+        {
+          "x": 410,
+          "y": 200,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    },
+    "deb": {
+      "packageCategory": "web",
+      "priority": "optional"
+    }
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@ghostery/adblocker": "^2.5.2",
+    "@ghostery/adblocker-electron": "^2.5.2"
+  },
+  "devDependencies": {
+    "builder": "^1.0.4",
+    "electron": "^43.8.7",
+    "electron-builder": "^26.15.3"
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  }
+}
