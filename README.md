@@ -19,6 +19,23 @@ GlozaNet is a modern, lightweight web browser focused on speed, simplicity, and 
 
 - Windows 10/11
 - MacOS 12 (Monterey) or higher
+- Linux (.deb support only):
+  - Gloza OS 26H2 or newer
+  - Ubuntu 22.04 and higher
+  - Debian 12 and higher
+  - Linux Mint 21 and higher
+  - Linux Mint Debian Edition (LMDE) 6+
+  - Pop!_OS 22.04 and higher
+  - Elementary OS 7 and higher
+  - Zorin OS 17 and higher
+  - MX Linux 23 and higher
+  - antiX 23 and higher
+  - Kali Linux (rolling — 2023.1+)
+  - Parrot OS 6 and higher
+  - Raspberry Pi OS
+  - Deepin 23 and higher
+  - KDE neon 24.04 and higher
+- **And all other Debian (12+) or Ubuntu (22.04 LTS+) based distributions**
 
 ## 📥 How to Download
 
