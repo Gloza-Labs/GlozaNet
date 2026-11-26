@@ -39,7 +39,7 @@ GlozaNet is a modern, lightweight web browser focused on speed, simplicity, and 
 
 ## 📥 How to Download
 
-1. Go to the [Releases](https://github.com/Gloza-Labs/GlozaNet/releases/tag/GlozaNet) page.
+1. Go to the [Releases](https://github.com/Gloza-Labs/GlozaNet/releases/latest) page.
 2. Download the latest GlozaNet release for your operating system from **Assets**.
 3. Open the downloaded file and install or run GlozaNet.
 
